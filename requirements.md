@@ -307,10 +307,6 @@ EdgeGuardian addresses these gaps with an offline, lightweight, student-friendly
 
 We welcome contributions from the community! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
-## License
-
-EdgeGuardian is released under the MIT License. See [LICENSE](LICENSE) for details.
-
----
 
 **Built with ❤️ for students, by students. Powered by AMD.**
+
