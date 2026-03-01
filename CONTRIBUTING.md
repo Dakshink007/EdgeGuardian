@@ -552,22 +552,6 @@ We follow responsible disclosure practices.
 
 ---
 
-## Community
-
-### Get Help
-
-- **Discord**: [Join our server](https://discord.gg/edgeguardian)
-- **Discussions**: [GitHub Discussions](https://github.com/EdgeGuardian/EdgeGuardian/discussions)
-- **Email**: support@edgeguardian.dev
-
-### Stay Updated
-
-- **Twitter**: [@EdgeGuardianAI](https://twitter.com/EdgeGuardianAI)
-- **Blog**: [blog.edgeguardian.dev](https://blog.edgeguardian.dev)
-- **Newsletter**: Subscribe for monthly updates
-
----
-
 ## Recognition
 
 Contributors are recognized in:
@@ -580,15 +564,7 @@ Top contributors may receive:
 - AMD hardware for testing
 - Conference sponsorships
 
----
 
-## Questions?
-
-Don't hesitate to ask! We're here to help:
-- Open a [Discussion](https://github.com/EdgeGuardian/EdgeGuardian/discussions)
-- Join our [Discord](https://discord.gg/edgeguardian)
-- Email: contribute@edgeguardian.dev
-
----
 
 **Thank you for contributing to EdgeGuardian! Together, we're making cybersecurity accessible to students worldwide.** 🛡️
+
